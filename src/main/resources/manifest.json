@@ -1,0 +1,14 @@
+{
+  "Group": "Jobs",
+  "Name": "TestHytalePlugin",
+  "Version": "1.0.0",
+  "Authors": [
+    {
+      "Name": "Jobs",
+      "Url": "https://github.com/JobsonMarinho/TestHytalePlugin"
+    }
+  ],
+  "Main": "me.jobs.TestPlugin",
+  "ServerVersion": "*",
+  "IncludesAssetPack": true
+}
